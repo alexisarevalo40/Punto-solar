@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>punto solar</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Punto Solar</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f4f4;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:#0f172a;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo img{
+height:80px;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#84cc16;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1400');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero-content{
+max-width:800px;
+}
+
+.hero h2{
+font-size:60px;
+margin-bottom:25px;
+}
+
+.hero p{
+font-size:22px;
+line-height:1.6;
+}
+
+/* SECCIONES */
+
+section{
+padding:80px 10%;
+}
+
+.titulo{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card-content h3{
+margin-bottom:15px;
+font-size:25px;
+color:#0f172a;
+}
+
+.card-content p{
+line-height:1.7;
+}
+
+/* SOBRE NOSOTROS */
+
+.about{
+background:white;
+padding:50px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.about h3{
+margin-top:30px;
+margin-bottom:15px;
+font-size:28px;
+color:#84cc16;
+}
+
+.about p{
+line-height:1.8;
+font-size:18px;
+}
+
+/* ORGANIGRAMA */
+
+.organigrama{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.img-organigrama{
+width:100%;
+max-width:950px;
+border-radius:15px;
+margin-top:30px;
+}
+
+.descripcion-area{
+margin-top:50px;
+text-align:left;
+}
+
+.descripcion-area h4{
+font-size:24px;
+margin-top:25px;
+color:#0f172a;
+}
+
+.descripcion-area p{
+margin-top:10px;
+line-height:1.7;
+font-size:17px;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:60px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+padding:20px;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+display:inline-block;
+margin:10px;
+}
+
+.hero h2{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+<img src="https://i.ibb.co/v66bRdt0/Captura-de-pantalla-29-5-2026-175332.png" alt="Logo Punto Solar">
+</div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#productos">Productos</a>
+<a href="#nosotros">Sobre Nosotros</a>
+<a href="#organigrama">Organigrama</a>
+</nav>
+
+</header>
+
+<!-- INICIO -->
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<h2>Energía limpia para un futuro sustentable</h2>
+
+<p>
+En Punto Solar brindamos soluciones energéticas innovadoras
+mediante kits solares inteligentes diseñados para hogares,
+comercios y emprendimientos. Nuestro objetivo es acercar la
+energía renovable a todas las personas de manera simple,
+accesible y eficiente.
+</p>
+
+</div>
+
+</section>
+
+<!-- PRODUCTOS -->
+
+<section id="productos">
+
+<h2 class="titulo">Productos y Servicios</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.pexels.com/photos/9875441/pexels-photo-9875441.jpeg">
+
+<div class="card-content">
+
+<h3>Kit Solar Residencial</h3>
+
+<p>
+Nuestros kits solares residenciales están diseñados para
+hogares que desean reducir el consumo eléctrico y aprovechar
+energía limpia y renovable. Incluyen paneles solares,
+baterías, inversores y un sistema inteligente de monitoreo
+que permite controlar el consumo energético en tiempo real.
+Además, ayudan al ahorro económico y contribuyen al cuidado
+del medio ambiente.
+</p>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>Kit Solar Comercial</h3>
+
+<p>
+Ofrecemos soluciones energéticas para comercios y empresas
+que necesitan optimizar su consumo eléctrico y reducir costos.
+Nuestros sistemas solares comerciales permiten abastecer
+oficinas, locales y emprendimientos utilizando energía
+renovable, garantizando eficiencia, sustentabilidad y
+autonomía energética.
+</p>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>Sistemas Portátiles</h3>
+
+<p>
+Los sistemas solares portátiles son ideales para espacios
+rurales, actividades al aire libre y zonas con acceso limitado
+a la red eléctrica. Son fáciles de transportar e instalar,
+permitiendo disponer de energía limpia de manera práctica,
+segura y eficiente en cualquier lugar.
+</p>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- SOBRE NOSOTROS -->
+
+<section id="nosotros">
+
+<h2 class="titulo">Sobre Nosotros</h2>
+
+<div class="about">
+
+<h3>Misión</h3>
+
+<p>
+Brindar soluciones de energía solar accesibles, eficientes y
+sustentables mediante kits solares inteligentes adaptados a
+las necesidades de hogares, comercios y emprendimientos.
+Nuestro objetivo es reducir la dependencia energética,
+disminuir los costos eléctricos y fomentar el uso de energías
+renovables que contribuyan al cuidado del medio ambiente y a
+una mejor calidad de vida.
+</p>
+
+<h3>Visión</h3>
+
+<p>
+Convertirnos en una empresa líder en soluciones de energía
+renovable a nivel nacional, reconocida por nuestra innovación,
+compromiso ambiental y capacidad de acercar la tecnología
+solar a todas las personas de manera simple, confiable y
+accesible.
+</p>
+
+<h3>Valores</h3>
+
+<p>
+En Punto Solar trabajamos guiados por valores fundamentales
+como la sustentabilidad, promoviendo el uso de energías
+limpias y renovables que reduzcan el impacto ambiental.
+También fomentamos la innovación constante para mejorar
+nuestros productos y servicios, ofreciendo soluciones modernas
+y eficientes.
+<br><br>
+
+Nos comprometemos con la calidad y la atención personalizada,
+brindando soluciones adaptadas a las necesidades de cada
+cliente. Además, creemos en la responsabilidad social y en la
+importancia de generar conciencia sobre el uso racional de la
+energía y el cuidado del planeta.
+</p>
+
+</div>
+
+</section>
+
+<!-- ORGANIGRAMA -->
+
+<section id="organigrama">
+
+<h2 class="titulo">Organigrama</h2>
+
+<div class="organigrama">
+
+<img src="https://i.ibb.co/Ps5z5wZt/Captura-de-pantalla-29-5-2026-174713.jpg" alt="Organigrama" class="img-organigrama">
+
+<div class="descripcion-area">
+
+<h4>Área Técnica</h4>
+
+<p>
+Encargada de la instalación, mantenimiento y funcionamiento
+de los sistemas solares, garantizando eficiencia y calidad
+en cada proyecto realizado.
+</p>
+
+<h4>Área Comercial</h4>
+
+<p>
+Responsable de las ventas, estrategias de marketing y atención
+personalizada al cliente, ofreciendo soluciones adaptadas a
+cada necesidad.
+</p>
+
+<h4>Área Administrativa</h4>
+
+<p>
+Gestiona las finanzas, compras y organización administrativa
+de la empresa para asegurar un correcto funcionamiento interno.
+</p>
+
+<h4>Área Logística</h4>
+
+<p>
+Coordina la distribución de productos, control de stock y
+gestión de proveedores, asegurando el abastecimiento y entrega
+eficiente de los equipos.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Punto Solar | Energía limpia, futuro sustentable
+</p>
+
+</footer>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
